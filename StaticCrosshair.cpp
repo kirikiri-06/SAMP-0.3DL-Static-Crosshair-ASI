@@ -1,6 +1,6 @@
 // StaticCrosshair.asi - port of StaticCrosshair.lua 1.0.0 by Musaigen
 // Target: gta_sa.exe 1.0 US (SA-MP 0.3DL). Patches the game only, not samp.dll.
-//
+// 
 #include <windows.h>
 #include <cstdint>
 #include <cstring>
