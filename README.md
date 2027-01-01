@@ -10,7 +10,7 @@ Ported from `StaticCrosshair.lua` 1.0.0 by **Musaigen**. Patches `gta_sa.exe` di
 
 ## Installation
 1. Download `StaticCrosshair.asi` and `StaticCrosshair.ini` from the **Releases** page on the right.
-2. Copy the files into your GTA San Andreas root directory (next to `gta_sa.exe`) or make a new folder inside Modloader `(\GTA San Andreas RIP\modloader\_ASIs\Static Crosshair\(here)`.
+2. Copy the files into your GTA San Andreas root directory (next to `gta_sa.exe`) or make a new folder inside Modloader `(D:\San Andreas Multiplayer\modloader\_ASIs\Static Crosshair\(here)`.
 
 ## Configuration
 
